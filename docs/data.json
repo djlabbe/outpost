@@ -1,3480 +1,4272 @@
 {
-  "generated_at": "2026-12-11T10:59:30.848808+00:00",
+  "generated_at": "2026-12-12T11:18:08.416272+00:00",
   "ticker_count": 503,
-  "signal_count": 442,
+  "signal_count": 541,
   "setup_count": 0,
   "signals": [
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "A",
-      "price": 176.63,
-      "date": "2026-12-10"
-    },
-    {
       "type": "Pullback",
-      "detail": "4.5% below 7-day high of $184.95",
+      "detail": "4.8% below 7-day high of $184.95",
       "bias": "bullish",
       "ticker": "A",
-      "price": 176.63,
-      "date": "2026-12-10"
+      "price": 176.13,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "A",
+      "price": 176.13,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.6% below 7-day high of $354.05",
+      "detail": "4.3% below 7-day high of $354.05",
       "bias": "bullish",
       "ticker": "AAPL",
-      "price": 341.43,
-      "date": "2026-12-10"
+      "price": 338.65,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.8",
+      "bias": "bearish",
+      "ticker": "ABNB",
+      "price": 189.61,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.2% below 7-day high of $107.67",
+      "detail": "3.3% below 7-day high of $107.67",
       "bias": "bullish",
       "ticker": "ABT",
-      "price": 103.18,
-      "date": "2026-12-10"
+      "price": 104.1,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 28.8",
+      "detail": "RSI14 = 21.7",
       "bias": "bullish",
       "ticker": "ACGL",
-      "price": 102.33,
-      "date": "2026-12-10"
+      "price": 100.17,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.7% below 7-day high of $106.23",
+      "detail": "5.7% below 7-day high of $106.23",
       "bias": "bullish",
       "ticker": "ACGL",
-      "price": 102.33,
-      "date": "2026-12-10"
+      "price": 100.17,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "ACN",
+      "price": 238.93,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.5% below 7-day high of $256.63",
+      "detail": "6.9% below 7-day high of $256.63",
       "bias": "bullish",
       "ticker": "ACN",
-      "price": 240.05,
-      "date": "2026-12-10"
+      "price": 238.93,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "ADM",
-      "price": 63.06,
-      "date": "2026-12-10"
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ACN",
+      "price": 238.93,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.1% below 7-day high of $67.86",
+      "detail": "6.7% below 7-day high of $222.81",
       "bias": "bullish",
-      "ticker": "ADM",
-      "price": 63.06,
-      "date": "2026-12-10"
+      "ticker": "ADBE",
+      "price": 207.89,
+      "date": "2026-12-11"
     },
     {
-      "type": "Hammer",
-      "detail": "Hammer candlestick on the latest bar",
+      "type": "Pullback",
+      "detail": "7.2% below 7-day high of $364.74",
       "bias": "bullish",
-      "ticker": "ADM",
-      "price": 63.06,
-      "date": "2026-12-10"
+      "ticker": "ADI",
+      "price": 338.61,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
       "ticker": "ADP",
-      "price": 316.38,
-      "date": "2026-12-10"
+      "price": 311.3,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.7% below 7-day high of $247.66",
+      "detail": "7.1% below 7-day high of $246.87",
       "bias": "bullish",
       "ticker": "ADSK",
-      "price": 230.95,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $113.90",
-      "bias": "bullish",
-      "ticker": "AEE",
-      "price": 109.12,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.8% below 7-day high of $130.30",
-      "bias": "bullish",
-      "ticker": "AEP",
-      "price": 124.07,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $125.01",
-      "bias": "bullish",
-      "ticker": "AFL",
-      "price": 119.77,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.1% below 7-day high of $81.48",
-      "bias": "bullish",
-      "ticker": "AIG",
-      "price": 75.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $318.46",
-      "bias": "bullish",
-      "ticker": "AIZ",
-      "price": 305.79,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $291.02",
-      "bias": "bullish",
-      "ticker": "AJG",
-      "price": 278.65,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $113.80",
-      "bias": "bullish",
-      "ticker": "AKAM",
-      "price": 107.94,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $192.74",
-      "bias": "bullish",
-      "ticker": "ALLE",
-      "price": 182.92,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $45.38",
-      "bias": "bullish",
-      "ticker": "AMCR",
-      "price": 42.59,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "AMD",
-      "price": 407.45,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "AME",
-      "price": 224.42,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.6% below 7-day high of $242.75",
-      "bias": "bullish",
-      "ticker": "AME",
-      "price": 224.42,
-      "date": "2026-12-10"
+      "price": 229.44,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "AMGN",
-      "price": 471.67,
-      "date": "2026-12-10"
+      "ticker": "ADSK",
+      "price": 229.44,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 27.6",
+      "bias": "bullish",
+      "ticker": "AEE",
+      "price": 105.22,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.9% below 7-day high of $504.79",
+      "detail": "7.6% below 7-day high of $113.90",
+      "bias": "bullish",
+      "ticker": "AEE",
+      "price": 105.22,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.0% below 7-day high of $130.30",
+      "bias": "bullish",
+      "ticker": "AEP",
+      "price": 121.17,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 29.0",
+      "bias": "bullish",
+      "ticker": "AFL",
+      "price": 117.03,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.4% below 7-day high of $125.01",
+      "bias": "bullish",
+      "ticker": "AFL",
+      "price": 117.03,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.7% below 7-day high of $315.01",
+      "bias": "bullish",
+      "ticker": "AIZ",
+      "price": 300.1,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $291.02",
+      "bias": "bullish",
+      "ticker": "AJG",
+      "price": 276.24,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 77.8",
+      "bias": "bearish",
+      "ticker": "AKAM",
+      "price": 109.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.9% below 7-day high of $113.80",
+      "bias": "bullish",
+      "ticker": "AKAM",
+      "price": 109.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "AKAM",
+      "price": 109.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ALB",
+      "price": 78.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.9% below 7-day high of $158.60",
+      "bias": "bullish",
+      "ticker": "ALGN",
+      "price": 147.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $267.90",
+      "bias": "bullish",
+      "ticker": "ALL",
+      "price": 251.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.4% below 7-day high of $192.74",
+      "bias": "bullish",
+      "ticker": "ALLE",
+      "price": 186.15,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.9% below 7-day high of $45.38",
+      "bias": "bullish",
+      "ticker": "AMCR",
+      "price": 42.69,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "AMCR",
+      "price": 42.69,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $242.75",
+      "bias": "bullish",
+      "ticker": "AME",
+      "price": 228.97,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "AMGN",
+      "price": 472.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "AMGN",
+      "price": 472.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.7% below 7-day high of $500.37",
       "bias": "bullish",
       "ticker": "AMP",
-      "price": 475.03,
-      "date": "2026-12-10"
+      "price": 466.84,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "AMT",
+      "price": 189.2,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.8% below 7-day high of $262.48",
+      "detail": "3.8% below 7-day high of $262.47",
       "bias": "bullish",
       "ticker": "AMZN",
-      "price": 249.89,
-      "date": "2026-12-10"
+      "price": 252.39,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "AMZN",
+      "price": 252.39,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.5% below 7-day high of $201.15",
+      "detail": "5.8% below 7-day high of $201.15",
       "bias": "bullish",
       "ticker": "ANET",
-      "price": 188.07,
-      "date": "2026-12-10"
+      "price": 189.56,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
       "detail": "5.4% below 7-day high of $340.03",
       "bias": "bullish",
       "ticker": "AON",
-      "price": 321.5,
-      "date": "2026-12-10"
+      "price": 321.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "AON",
+      "price": 321.61,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.1% below 7-day high of $66.97",
+      "detail": "4.0% below 7-day high of $66.97",
       "bias": "bullish",
       "ticker": "AOS",
-      "price": 63.58,
-      "date": "2026-12-10"
+      "price": 64.28,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "APO",
+      "price": 110.85,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 77.1",
+      "bias": "bearish",
+      "ticker": "APP",
+      "price": 448.53,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $438.37",
+      "bias": "bullish",
+      "ticker": "APP",
+      "price": 448.53,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "8.0% below 7-day high of $323.63",
+      "detail": "4.5% below 7-day high of $38.06",
       "bias": "bullish",
-      "ticker": "APD",
-      "price": 297.83,
-      "date": "2026-12-10"
+      "ticker": "APTV",
+      "price": 36.34,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "APH",
-      "price": 73.26,
-      "date": "2026-12-10"
+      "ticker": "APTV",
+      "price": 36.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $40.15",
+      "bias": "bullish",
+      "ticker": "ARE",
+      "price": 37.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ARE",
+      "price": 37.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.4% below 7-day high of $140.14",
+      "bias": "bullish",
+      "ticker": "ARES",
+      "price": 129.74,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $173.21",
+      "bias": "bullish",
+      "ticker": "ATO",
+      "price": 164.54,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bullish Crossover",
       "detail": "MACD crossed above its signal line",
       "bias": "bullish",
-      "ticker": "APP",
-      "price": 438.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "30-Day High",
-      "detail": "Closed above 30-day high of $437.00",
-      "bias": "bullish",
-      "ticker": "APP",
-      "price": 438.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "APP",
-      "price": 438.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.4% below 7-day high of $38.31",
-      "bias": "bullish",
-      "ticker": "APTV",
-      "price": 35.87,
-      "date": "2026-12-10"
+      "ticker": "AVGO",
+      "price": 350.8,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "ATO",
-      "price": 168.17,
-      "date": "2026-12-10"
+      "ticker": "AVY",
+      "price": 181.7,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 78.3",
+      "bias": "bearish",
+      "ticker": "AXON",
+      "price": 394.08,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.2% below 7-day high of $344.08",
+      "detail": "3.9% below 7-day high of $409.90",
       "bias": "bullish",
-      "ticker": "AVGO",
-      "price": 322.66,
-      "date": "2026-12-10"
+      "ticker": "AXON",
+      "price": 394.08,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
-      "ticker": "AVGO",
-      "price": 322.66,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "AVGO",
-      "price": 322.66,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.6% below 7-day high of $186.44",
-      "bias": "bullish",
-      "ticker": "AVY",
-      "price": 179.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.8",
-      "bias": "bearish",
-      "ticker": "AWK",
-      "price": 158.11,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "AWK",
-      "price": 158.11,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.7",
-      "bias": "bearish",
       "ticker": "AXON",
-      "price": 385.31,
-      "date": "2026-12-10"
+      "price": 394.08,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.0% below 7-day high of $409.90",
-      "bias": "bullish",
-      "ticker": "AXON",
-      "price": 385.31,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.7% below 7-day high of $320.43",
+      "detail": "6.2% below 7-day high of $320.43",
       "bias": "bullish",
       "ticker": "AXP",
-      "price": 302.18,
-      "date": "2026-12-10"
+      "price": 300.52,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "AXP",
+      "price": 300.52,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "AZO",
+      "price": 3165.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.9% below 7-day high of $173.57",
+      "bias": "bullish",
+      "ticker": "BA",
+      "price": 159.87,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
       "ticker": "BA",
-      "price": 158.04,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 29.5",
-      "bias": "bullish",
-      "ticker": "BAC",
-      "price": 45.32,
-      "date": "2026-12-10"
+      "price": 159.87,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.3% below 7-day high of $48.37",
+      "detail": "5.9% below 7-day high of $48.17",
       "bias": "bullish",
       "ticker": "BAC",
-      "price": 45.32,
-      "date": "2026-12-10"
+      "price": 45.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "BAC",
+      "price": 45.33,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.5% below 7-day high of $66.95",
+      "detail": "3.3% below 7-day high of $66.95",
       "bias": "bullish",
       "ticker": "BALL",
-      "price": 63.97,
-      "date": "2026-12-10"
+      "price": 64.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "BALL",
+      "price": 64.75,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.9% below 7-day high of $26.98",
+      "detail": "5.2% below 7-day high of $26.98",
       "bias": "bullish",
       "ticker": "BAX",
-      "price": 25.11,
-      "date": "2026-12-10"
+      "price": 25.59,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.0% below 7-day high of $105.61",
+      "detail": "7.6% below 7-day high of $105.61",
       "bias": "bullish",
       "ticker": "BBY",
-      "price": 99.23,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "BBY",
-      "price": 99.23,
-      "date": "2026-12-10"
+      "price": 97.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.2% below 7-day high of $218.81",
+      "detail": "4.1% below 7-day high of $218.81",
       "bias": "bullish",
       "ticker": "BDX",
-      "price": 205.3,
-      "date": "2026-12-10"
+      "price": 209.73,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.7% below 7-day high of $35.02",
-      "bias": "bullish",
-      "ticker": "BEN",
-      "price": 32.34,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $30.21",
+      "detail": "4.5% below 7-day high of $30.21",
       "bias": "bullish",
       "ticker": "BF-B",
-      "price": 28.97,
-      "date": "2026-12-10"
+      "price": 28.84,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.3% below 7-day high of $92.74",
+      "bias": "bullish",
+      "ticker": "BG",
+      "price": 87.86,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 73.6",
+      "detail": "RSI14 = 73.2",
       "bias": "bearish",
       "ticker": "BIIB",
-      "price": 301.41,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.7% below 7-day high of $49.52",
-      "bias": "bullish",
-      "ticker": "BKR",
-      "price": 46.72,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $1161.71",
-      "bias": "bullish",
-      "ticker": "BLK",
-      "price": 1091.06,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.0% below 7-day high of $64.88",
-      "bias": "bullish",
-      "ticker": "BMY",
-      "price": 61.0,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.3% below 7-day high of $150.94",
-      "bias": "bullish",
-      "ticker": "BNY",
-      "price": 139.85,
-      "date": "2026-12-10"
+      "price": 301.84,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
+      "ticker": "BKNG",
+      "price": 155.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.1% below 7-day high of $49.41",
+      "bias": "bullish",
+      "ticker": "BKR",
+      "price": 46.39,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.4% below 7-day high of $1161.71",
+      "bias": "bullish",
+      "ticker": "BLK",
+      "price": 1087.12,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "BLK",
+      "price": 1087.12,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "BMY",
+      "price": 59.9,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.7% below 7-day high of $64.88",
+      "bias": "bullish",
+      "ticker": "BMY",
+      "price": 59.9,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
       "ticker": "BNY",
-      "price": 139.85,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.2% below 7-day high of $581.95",
-      "bias": "bullish",
-      "ticker": "BRK-B",
-      "price": 563.55,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.7% below 7-day high of $76.61",
-      "bias": "bullish",
-      "ticker": "BRO",
-      "price": 73.75,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "BSX",
-      "price": 42.72,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.0% below 7-day high of $44.97",
-      "bias": "bullish",
-      "ticker": "BSX",
-      "price": 42.72,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "CARR",
-      "price": 51.2,
-      "date": "2026-12-10"
+      "price": 138.22,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 71.5",
+      "detail": "RSI14 = 72.0",
       "bias": "bearish",
-      "ticker": "CASY",
-      "price": 741.32,
-      "date": "2026-12-10"
+      "ticker": "BR",
+      "price": 196.97,
+      "date": "2026-12-11"
     },
     {
       "type": "30-Day High",
-      "detail": "Closed above 30-day high of $737.91",
+      "detail": "Closed above 30-day high of $195.45",
       "bias": "bullish",
-      "ticker": "CASY",
-      "price": 741.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "CASY",
-      "price": 741.32,
-      "date": "2026-12-10"
+      "ticker": "BR",
+      "price": 196.97,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.3% below 7-day high of $378.93",
+      "detail": "3.6% below 7-day high of $581.95",
+      "bias": "bullish",
+      "ticker": "BRK-B",
+      "price": 560.72,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $76.61",
+      "bias": "bullish",
+      "ticker": "BRO",
+      "price": 73.1,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "BX",
+      "price": 113.25,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "BXP",
+      "price": 63.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $377.87",
       "bias": "bullish",
       "ticker": "CB",
-      "price": 366.34,
-      "date": "2026-12-10"
+      "price": 356.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "CBOE",
+      "price": 374.47,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.9% below 7-day high of $388.74",
+      "detail": "3.7% below 7-day high of $388.74",
       "bias": "bullish",
       "ticker": "CBOE",
-      "price": 373.58,
-      "date": "2026-12-10"
+      "price": 374.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "CBRE",
+      "price": 135.02,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.6% below 7-day high of $140.47",
+      "detail": "3.9% below 7-day high of $140.47",
       "bias": "bullish",
       "ticker": "CBRE",
-      "price": 132.66,
-      "date": "2026-12-10"
+      "price": 135.02,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
+      "type": "MACD Bullish Crossover",
+      "detail": "MACD crossed above its signal line",
+      "bias": "bullish",
       "ticker": "CCL",
-      "price": 29.11,
-      "date": "2026-12-10"
+      "price": 29.46,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.7% below 7-day high of $312.13",
+      "detail": "3.7% below 7-day high of $311.87",
       "bias": "bullish",
       "ticker": "CDNS",
-      "price": 297.33,
-      "date": "2026-12-10"
+      "price": 300.29,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "CHD",
+      "price": 111.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "CDW",
-      "price": 171.6,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.8% below 7-day high of $184.17",
-      "bias": "bullish",
-      "ticker": "CDW",
-      "price": 171.6,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.8% below 7-day high of $121.36",
-      "bias": "bullish",
-      "ticker": "CF",
-      "price": 115.57,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.9% below 7-day high of $147.11",
-      "bias": "bullish",
-      "ticker": "CHRW",
-      "price": 139.93,
-      "date": "2026-12-10"
+      "ticker": "CHD",
+      "price": 111.59,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 74.4",
+      "detail": "RSI14 = 78.8",
       "bias": "bearish",
       "ticker": "CHTR",
-      "price": 174.56,
-      "date": "2026-12-10"
+      "price": 175.76,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.1% below 7-day high of $182.07",
+      "detail": "3.5% below 7-day high of $182.07",
       "bias": "bullish",
       "ticker": "CHTR",
-      "price": 174.56,
-      "date": "2026-12-10"
+      "price": 175.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "CHTR",
+      "price": 175.76,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.1% below 7-day high of $273.82",
+      "detail": "5.4% below 7-day high of $273.82",
       "bias": "bullish",
       "ticker": "CI",
-      "price": 265.29,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $189.40",
-      "bias": "bullish",
-      "ticker": "CINF",
-      "price": 180.66,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bearish Engulfing",
-      "detail": "Bearish Engulfing candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "CLX",
-      "price": 112.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $27.31",
-      "bias": "bullish",
-      "ticker": "CMCSA",
-      "price": 26.28,
-      "date": "2026-12-10"
+      "price": 258.95,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "CME",
-      "price": 320.43,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Golden Cross",
-      "detail": "SMA50 crossed above SMA200",
-      "bias": "bullish",
-      "ticker": "CMG",
-      "price": 39.4,
-      "date": "2026-12-10"
+      "ticker": "CIEN",
+      "price": 243.01,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.4% below 7-day high of $40.80",
+      "detail": "6.8% below 7-day high of $189.40",
       "bias": "bullish",
-      "ticker": "CMG",
-      "price": 39.4,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.4% below 7-day high of $456.51",
-      "bias": "bullish",
-      "ticker": "CMI",
-      "price": 422.62,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.2% below 7-day high of $65.27",
-      "bias": "bullish",
-      "ticker": "CNC",
-      "price": 61.85,
-      "date": "2026-12-10"
+      "ticker": "CINF",
+      "price": 176.46,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 72.1",
+      "detail": "RSI14 = 70.5",
       "bias": "bearish",
-      "ticker": "CNP",
-      "price": 41.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 27.6",
-      "bias": "bullish",
-      "ticker": "COF",
-      "price": 170.0,
-      "date": "2026-12-10"
+      "ticker": "CLX",
+      "price": 113.39,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.0% below 7-day high of $182.88",
+      "detail": "3.4% below 7-day high of $27.31",
       "bias": "bullish",
-      "ticker": "COF",
-      "price": 170.0,
-      "date": "2026-12-10"
+      "ticker": "CMCSA",
+      "price": 26.38,
+      "date": "2026-12-11"
     },
     {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "COHR",
-      "price": 239.19,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.9% below 7-day high of $140.68",
-      "bias": "bullish",
-      "ticker": "COP",
-      "price": 135.2,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bearish Engulfing",
-      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "COP",
-      "price": 135.2,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.5% below 7-day high of $1105.04",
-      "bias": "bullish",
-      "ticker": "COST",
-      "price": 1066.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.9% below 7-day high of $465.63",
-      "bias": "bullish",
-      "ticker": "CPAY",
-      "price": 447.43,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "CPT",
-      "price": 96.64,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "CPT",
-      "price": 96.64,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.2% below 7-day high of $96.44",
-      "bias": "bullish",
-      "ticker": "CRH",
-      "price": 89.52,
-      "date": "2026-12-10"
+      "ticker": "CMCSA",
+      "price": 26.38,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
       "detail": "RSI14 = 74.0",
       "bias": "bearish",
-      "ticker": "CSCO",
-      "price": 116.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.7% below 7-day high of $120.57",
-      "bias": "bullish",
-      "ticker": "CSCO",
-      "price": 116.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.0% below 7-day high of $34.59",
-      "bias": "bullish",
-      "ticker": "CSGP",
-      "price": 32.17,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.7",
-      "bias": "bearish",
-      "ticker": "CTSH",
-      "price": 62.67,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $66.02",
-      "bias": "bullish",
-      "ticker": "CTSH",
-      "price": 62.67,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "CTSH",
-      "price": 62.67,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $77.50",
-      "bias": "bullish",
-      "ticker": "CVNA",
-      "price": 74.27,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $86.05",
-      "bias": "bullish",
-      "ticker": "CVS",
-      "price": 82.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.2% below 7-day high of $69.27",
-      "bias": "bullish",
-      "ticker": "D",
-      "price": 65.67,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $84.00",
-      "bias": "bullish",
-      "ticker": "DAL",
-      "price": 80.16,
-      "date": "2026-12-10"
+      "ticker": "CMG",
+      "price": 40.01,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "DAL",
-      "price": 80.16,
-      "date": "2026-12-10"
+      "ticker": "CMG",
+      "price": 40.01,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.9% below 7-day high of $180.59",
+      "detail": "6.8% below 7-day high of $456.51",
       "bias": "bullish",
-      "ticker": "DASH",
-      "price": 166.38,
-      "date": "2026-12-10"
+      "ticker": "CMI",
+      "price": 425.55,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.4% below 7-day high of $160.72",
+      "detail": "3.5% below 7-day high of $71.67",
       "bias": "bullish",
-      "ticker": "DD",
-      "price": 152.06,
-      "date": "2026-12-10"
+      "ticker": "CMS",
+      "price": 69.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "CMS",
+      "price": 69.19,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.3% below 7-day high of $670.16",
+      "detail": "6.7% below 7-day high of $65.27",
       "bias": "bullish",
-      "ticker": "DE",
-      "price": 634.52,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.4% below 7-day high of $139.56",
-      "bias": "bullish",
-      "ticker": "DG",
-      "price": 134.83,
-      "date": "2026-12-10"
+      "ticker": "CNC",
+      "price": 60.89,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "DGX",
-      "price": 265.94,
-      "date": "2026-12-10"
+      "ticker": "CNP",
+      "price": 39.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.3% below 7-day high of $149.62",
+      "detail": "5.6% below 7-day high of $41.88",
       "bias": "bullish",
-      "ticker": "DHI",
-      "price": 143.23,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "DHR",
-      "price": 222.15,
-      "date": "2026-12-10"
+      "ticker": "CNP",
+      "price": 39.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.7% below 7-day high of $235.62",
+      "detail": "7.2% below 7-day high of $182.88",
       "bias": "bullish",
-      "ticker": "DHR",
-      "price": 222.15,
-      "date": "2026-12-10"
+      "ticker": "COF",
+      "price": 169.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "COF",
+      "price": 169.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.3% below 7-day high of $270.04",
+      "bias": "bullish",
+      "ticker": "COHR",
+      "price": 255.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bullish Engulfing",
+      "detail": "Bullish Engulfing candlestick on the latest bar",
+      "bias": "bullish",
+      "ticker": "COHR",
+      "price": 255.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "COO",
+      "price": 60.74,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 78.9",
+      "detail": "RSI14 = 70.2",
       "bias": "bearish",
-      "ticker": "DIS",
-      "price": 132.41,
-      "date": "2026-12-10"
+      "ticker": "COR",
+      "price": 361.72,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $1105.04",
+      "bias": "bullish",
+      "ticker": "COST",
+      "price": 1048.88,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $465.63",
+      "bias": "bullish",
+      "ticker": "CPAY",
+      "price": 436.07,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bullish Crossover",
+      "detail": "MACD crossed above its signal line",
+      "bias": "bullish",
+      "ticker": "CPRT",
+      "price": 32.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "CPRT",
+      "price": 32.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.2% below 7-day high of $96.44",
+      "bias": "bullish",
+      "ticker": "CRH",
+      "price": 90.43,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "CRH",
+      "price": 90.43,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 82.1",
+      "bias": "bearish",
+      "ticker": "CSCO",
+      "price": 117.58,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "DLR",
-      "price": 161.8,
-      "date": "2026-12-10"
+      "ticker": "CSGP",
+      "price": 32.58,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.5% below 7-day high of $171.26",
+      "detail": "5.8% below 7-day high of $34.59",
+      "bias": "bullish",
+      "ticker": "CSGP",
+      "price": 32.58,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "CSX",
+      "price": 48.37,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bullish Engulfing",
+      "detail": "Bullish Engulfing candlestick on the latest bar",
+      "bias": "bullish",
+      "ticker": "CTAS",
+      "price": 223.09,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.0% below 7-day high of $66.02",
+      "bias": "bullish",
+      "ticker": "CTSH",
+      "price": 61.42,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 75.1",
+      "bias": "bearish",
+      "ticker": "CVNA",
+      "price": 77.97,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $77.56",
+      "bias": "bullish",
+      "ticker": "CVNA",
+      "price": 77.97,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $86.05",
+      "bias": "bullish",
+      "ticker": "CVS",
+      "price": 80.16,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "CVX",
+      "price": 198.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "8.0% below 7-day high of $215.67",
+      "bias": "bullish",
+      "ticker": "CVX",
+      "price": 198.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $180.59",
+      "bias": "bullish",
+      "ticker": "DASH",
+      "price": 172.37,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $160.72",
+      "bias": "bullish",
+      "ticker": "DD",
+      "price": 154.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "DE",
+      "price": 629.22,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.1% below 7-day high of $670.16",
+      "bias": "bullish",
+      "ticker": "DE",
+      "price": 629.22,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.1% below 7-day high of $81.45",
+      "bias": "bullish",
+      "ticker": "DECK",
+      "price": 75.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "DECK",
+      "price": 75.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "DELL",
+      "price": 300.8,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $149.62",
+      "bias": "bullish",
+      "ticker": "DHI",
+      "price": 143.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.6% below 7-day high of $235.62",
+      "bias": "bullish",
+      "ticker": "DHR",
+      "price": 222.37,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 85.3",
+      "bias": "bearish",
+      "ticker": "DIS",
+      "price": 131.7,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "DIS",
+      "price": 131.7,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $171.26",
       "bias": "bullish",
       "ticker": "DLR",
-      "price": 161.8,
-      "date": "2026-12-10"
+      "price": 162.65,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "DLR",
+      "price": 162.65,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.4% below 7-day high of $152.82",
+      "detail": "3.2% below 7-day high of $152.82",
       "bias": "bullish",
       "ticker": "DLTR",
-      "price": 144.59,
-      "date": "2026-12-10"
+      "price": 147.88,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.7% below 7-day high of $20.70",
+      "detail": "3.2% below 7-day high of $20.70",
       "bias": "bullish",
       "ticker": "DOC",
-      "price": 19.72,
-      "date": "2026-12-10"
+      "price": 20.04,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
       "detail": "7.8% below 7-day high of $212.16",
       "bias": "bullish",
       "ticker": "DOV",
-      "price": 195.63,
-      "date": "2026-12-10"
+      "price": 195.6,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "DOV",
+      "price": 195.6,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 28.4",
+      "detail": "RSI14 = 27.6",
       "bias": "bullish",
       "ticker": "DOW",
-      "price": 27.01,
-      "date": "2026-12-10"
+      "price": 25.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "DPZ",
+      "price": 368.7,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.8% below 7-day high of $244.79",
+      "detail": "5.3% below 7-day high of $244.79",
       "bias": "bullish",
       "ticker": "DRI",
-      "price": 233.13,
-      "date": "2026-12-10"
+      "price": 231.92,
+      "date": "2026-12-11"
     },
     {
-      "type": "Hammer",
-      "detail": "Hammer candlestick on the latest bar",
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $139.31",
       "bias": "bullish",
-      "ticker": "DRI",
-      "price": 233.13,
-      "date": "2026-12-10"
+      "ticker": "DTE",
+      "price": 132.18,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $132.17",
+      "bias": "bullish",
+      "ticker": "DUK",
+      "price": 126.85,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
       "detail": "3.0% below 7-day high of $165.51",
       "bias": "bullish",
       "ticker": "DVA",
-      "price": 160.49,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $44.76",
-      "bias": "bullish",
-      "ticker": "DVN",
-      "price": 43.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 22.4",
-      "bias": "bullish",
-      "ticker": "EBAY",
-      "price": 101.42,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.4% below 7-day high of $109.52",
-      "bias": "bullish",
-      "ticker": "EBAY",
-      "price": 101.42,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $313.33",
-      "bias": "bullish",
-      "ticker": "ECL",
-      "price": 300.0,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Hammer",
-      "detail": "Hammer candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "ED",
-      "price": 118.77,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.7% below 7-day high of $182.81",
-      "bias": "bullish",
-      "ticker": "EFX",
-      "price": 174.22,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.4% below 7-day high of $425.27",
-      "bias": "bullish",
-      "ticker": "EG",
-      "price": 402.44,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "EL",
-      "price": 107.24,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "EMR",
-      "price": 152.84,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.6% below 7-day high of $153.42",
-      "bias": "bullish",
-      "ticker": "EOG",
-      "price": 147.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "EQIX",
-      "price": 978.38,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $1016.84",
-      "bias": "bullish",
-      "ticker": "EQIX",
-      "price": 978.38,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.6% below 7-day high of $52.81",
-      "bias": "bullish",
-      "ticker": "EQT",
-      "price": 50.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "EQT",
-      "price": 50.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.4% below 7-day high of $277.88",
-      "bias": "bullish",
-      "ticker": "ERIE",
-      "price": 268.43,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $110.13",
-      "bias": "bullish",
-      "ticker": "ETR",
-      "price": 104.49,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.3% below 7-day high of $88.26",
-      "bias": "bullish",
-      "ticker": "EVRG",
-      "price": 83.56,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "EW",
-      "price": 105.06,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $45.96",
-      "bias": "bullish",
-      "ticker": "EXC",
-      "price": 44.44,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.6% below 7-day high of $87.78",
-      "bias": "bullish",
-      "ticker": "EXE",
-      "price": 84.66,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.5% below 7-day high of $207.94",
-      "bias": "bullish",
-      "ticker": "EXPD",
-      "price": 200.59,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.4% below 7-day high of $259.61",
-      "bias": "bullish",
-      "ticker": "EXPE",
-      "price": 248.29,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.4% below 7-day high of $12.32",
-      "bias": "bullish",
-      "ticker": "F",
-      "price": 11.41,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.9% below 7-day high of $187.77",
-      "bias": "bullish",
-      "ticker": "FANG",
-      "price": 180.5,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bearish Engulfing",
-      "detail": "Bearish Engulfing candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "FANG",
-      "price": 180.5,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.9% below 7-day high of $54.33",
-      "bias": "bullish",
-      "ticker": "FAST",
-      "price": 51.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.0% below 7-day high of $54.06",
-      "bias": "bullish",
-      "ticker": "FCX",
-      "price": 51.36,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "FDS",
-      "price": 315.58,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.6% below 7-day high of $338.01",
-      "bias": "bullish",
-      "ticker": "FDS",
-      "price": 315.58,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.7% below 7-day high of $324.91",
-      "bias": "bullish",
-      "ticker": "FDX",
-      "price": 300.02,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $47.35",
-      "bias": "bullish",
-      "ticker": "FE",
-      "price": 45.57,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.2% below 7-day high of $260.63",
-      "bias": "bullish",
-      "ticker": "FERG",
-      "price": 244.35,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 71.6",
-      "bias": "bearish",
-      "ticker": "FFIV",
-      "price": 387.27,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $412.53",
-      "bias": "bullish",
-      "ticker": "FFIV",
-      "price": 387.27,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "FIS",
-      "price": 23.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 29.9",
-      "bias": "bullish",
-      "ticker": "FITB",
-      "price": 47.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.4% below 7-day high of $50.80",
-      "bias": "bullish",
-      "ticker": "FITB",
-      "price": 47.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 78.3",
-      "bias": "bearish",
-      "ticker": "FOX",
-      "price": 63.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "FOX",
-      "price": 63.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 79.0",
-      "bias": "bearish",
-      "ticker": "FOXA",
-      "price": 70.79,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.0",
-      "bias": "bearish",
-      "ticker": "FTNT",
-      "price": 171.39,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.1% below 7-day high of $184.56",
-      "bias": "bullish",
-      "ticker": "FTNT",
-      "price": 171.39,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.5% below 7-day high of $68.43",
-      "bias": "bullish",
-      "ticker": "FTV",
-      "price": 63.95,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Golden Cross",
-      "detail": "SMA50 crossed above SMA200",
-      "bias": "bullish",
-      "ticker": "GD",
-      "price": 377.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 76.6",
-      "bias": "bearish",
-      "ticker": "GD",
-      "price": 377.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.7% below 7-day high of $103.30",
-      "bias": "bullish",
-      "ticker": "GDDY",
-      "price": 99.5,
-      "date": "2026-12-10"
+      "price": 160.51,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "GDDY",
-      "price": 99.5,
-      "date": "2026-12-10"
+      "ticker": "DVA",
+      "price": 160.51,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.2% below 7-day high of $346.12",
+      "detail": "3.6% below 7-day high of $109.52",
       "bias": "bullish",
-      "ticker": "GE",
-      "price": 335.0,
-      "date": "2026-12-10"
+      "ticker": "EBAY",
+      "price": 105.62,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.6% below 7-day high of $84.25",
+      "detail": "3.3% below 7-day high of $313.33",
       "bias": "bullish",
-      "ticker": "GEHC",
-      "price": 77.84,
-      "date": "2026-12-10"
+      "ticker": "ECL",
+      "price": 303.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ECL",
+      "price": 303.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.2% below 7-day high of $121.69",
+      "bias": "bullish",
+      "ticker": "ED",
+      "price": 116.56,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "ED",
+      "price": 116.56,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Golden Cross",
+      "detail": "SMA50 crossed above SMA200",
+      "bias": "bullish",
+      "ticker": "EFX",
+      "price": 175.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.8% below 7-day high of $182.81",
+      "bias": "bullish",
+      "ticker": "EFX",
+      "price": 175.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 26.4",
+      "bias": "bullish",
+      "ticker": "EG",
+      "price": 388.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.8% below 7-day high of $64.37",
+      "bias": "bullish",
+      "ticker": "EIX",
+      "price": 60.62,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.3% below 7-day high of $117.72",
+      "bias": "bullish",
+      "ticker": "EL",
+      "price": 109.16,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $388.96",
+      "bias": "bullish",
+      "ticker": "ELV",
+      "price": 369.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.6% below 7-day high of $691.78",
+      "bias": "bullish",
+      "ticker": "EME",
+      "price": 639.48,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $1016.84",
+      "bias": "bullish",
+      "ticker": "EQIX",
+      "price": 985.81,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "EQIX",
+      "price": 985.81,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "GEV",
-      "price": 691.76,
-      "date": "2026-12-10"
+      "ticker": "EQT",
+      "price": 49.23,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.2% below 7-day high of $174.92",
+      "detail": "6.8% below 7-day high of $52.81",
       "bias": "bullish",
-      "ticker": "GILD",
-      "price": 169.39,
-      "date": "2026-12-10"
+      "ticker": "EQT",
+      "price": 49.23,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.4% below 7-day high of $33.73",
+      "detail": "3.6% below 7-day high of $277.88",
       "bias": "bullish",
-      "ticker": "GIS",
-      "price": 31.91,
-      "date": "2026-12-10"
+      "ticker": "ERIE",
+      "price": 267.88,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.8% below 7-day high of $72.49",
+      "bias": "bullish",
+      "ticker": "ES",
+      "price": 69.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "ESS",
+      "price": 268.45,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ETN",
+      "price": 320.37,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 29.0",
+      "bias": "bullish",
+      "ticker": "EVRG",
+      "price": 81.48,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.7% below 7-day high of $88.26",
+      "bias": "bullish",
+      "ticker": "EVRG",
+      "price": 81.48,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "EW",
+      "price": 105.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $45.96",
+      "bias": "bullish",
+      "ticker": "EXC",
+      "price": 43.6,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "EXE",
+      "price": 81.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.9% below 7-day high of $87.66",
+      "bias": "bullish",
+      "ticker": "EXE",
+      "price": 81.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.2% below 7-day high of $207.94",
+      "bias": "bullish",
+      "ticker": "EXPD",
+      "price": 201.22,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "EXR",
+      "price": 157.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $12.11",
+      "bias": "bullish",
+      "ticker": "F",
+      "price": 11.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "FANG",
+      "price": 170.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.5% below 7-day high of $54.33",
+      "bias": "bullish",
+      "ticker": "FAST",
+      "price": 52.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.6% below 7-day high of $54.06",
+      "bias": "bullish",
+      "ticker": "FCX",
+      "price": 51.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "FDX",
+      "price": 297.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 25.5",
+      "bias": "bullish",
+      "ticker": "FE",
+      "price": 44.64,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $47.35",
+      "bias": "bullish",
+      "ticker": "FE",
+      "price": 44.64,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.7% below 7-day high of $260.63",
+      "bias": "bullish",
+      "ticker": "FERG",
+      "price": 248.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 80.2",
+      "bias": "bearish",
+      "ticker": "FFIV",
+      "price": 398.95,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.3% below 7-day high of $412.53",
+      "bias": "bullish",
+      "ticker": "FFIV",
+      "price": 398.95,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 23.9",
+      "bias": "bullish",
+      "ticker": "FICO",
+      "price": 611.59,
+      "date": "2026-12-11"
     },
     {
       "type": "Hammer",
       "detail": "Hammer candlestick on the latest bar",
       "bias": "bullish",
+      "ticker": "FISV",
+      "price": 48.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 82.4",
+      "bias": "bearish",
+      "ticker": "FOX",
+      "price": 63.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "FOX",
+      "price": 63.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 82.3",
+      "bias": "bearish",
+      "ticker": "FOXA",
+      "price": 70.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $113.18",
+      "bias": "bullish",
+      "ticker": "FRT",
+      "price": 109.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $153.22",
+      "bias": "bullish",
+      "ticker": "FSLR",
+      "price": 144.56,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 75.7",
+      "bias": "bearish",
+      "ticker": "FTNT",
+      "price": 173.11,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.2% below 7-day high of $184.56",
+      "bias": "bullish",
+      "ticker": "FTNT",
+      "price": 173.11,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "FTNT",
+      "price": 173.11,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.6% below 7-day high of $68.43",
+      "bias": "bullish",
+      "ticker": "FTV",
+      "price": 63.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "FTV",
+      "price": 63.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 78.0",
+      "bias": "bearish",
+      "ticker": "GD",
+      "price": 372.24,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 72.5",
+      "bias": "bearish",
+      "ticker": "GE",
+      "price": 346.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $346.12",
+      "bias": "bullish",
+      "ticker": "GE",
+      "price": 346.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.9% below 7-day high of $84.25",
+      "bias": "bullish",
+      "ticker": "GEHC",
+      "price": 78.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "GEN",
+      "price": 31.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.5% below 7-day high of $32.81",
+      "bias": "bullish",
+      "ticker": "GEN",
+      "price": 31.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $174.92",
+      "bias": "bullish",
+      "ticker": "GILD",
+      "price": 166.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 20.8",
+      "bias": "bullish",
       "ticker": "GIS",
-      "price": 31.91,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "GL",
-      "price": 147.82,
-      "date": "2026-12-10"
+      "price": 31.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.7% below 7-day high of $155.11",
+      "detail": "6.5% below 7-day high of $33.73",
+      "bias": "bullish",
+      "ticker": "GIS",
+      "price": 31.54,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $155.11",
       "bias": "bullish",
       "ticker": "GL",
-      "price": 147.82,
-      "date": "2026-12-10"
+      "price": 147.35,
+      "date": "2026-12-11"
     },
     {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $85.43",
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "GL",
+      "price": 147.35,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Hammer",
+      "detail": "Hammer candlestick on the latest bar",
       "bias": "bullish",
-      "ticker": "GM",
-      "price": 81.73,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "GNRC",
-      "price": 203.26,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "GRMN",
-      "price": 277.92,
-      "date": "2026-12-10"
+      "ticker": "GOOG",
+      "price": 264.8,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.1% below 7-day high of $292.72",
+      "detail": "7.8% below 7-day high of $291.49",
+      "bias": "bullish",
+      "ticker": "GOOGL",
+      "price": 268.85,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $126.62",
+      "bias": "bullish",
+      "ticker": "GPC",
+      "price": 121.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "GPN",
+      "price": 86.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.7% below 7-day high of $288.92",
       "bias": "bullish",
       "ticker": "GRMN",
-      "price": 277.92,
-      "date": "2026-12-10"
+      "price": 275.48,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.6% below 7-day high of $846.95",
+      "detail": "6.4% below 7-day high of $846.95",
       "bias": "bullish",
       "ticker": "GS",
-      "price": 790.64,
-      "date": "2026-12-10"
+      "price": 792.53,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "GS",
+      "price": 792.53,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.5% below 7-day high of $1480.64",
+      "detail": "3.7% below 7-day high of $1480.64",
       "bias": "bullish",
       "ticker": "GWW",
-      "price": 1428.65,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "HAL",
-      "price": 30.23,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.8% below 7-day high of $32.79",
-      "bias": "bullish",
-      "ticker": "HAL",
-      "price": 30.23,
-      "date": "2026-12-10"
+      "price": 1425.41,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 28.3",
+      "detail": "RSI14 = 24.1",
       "bias": "bullish",
       "ticker": "HBAN",
-      "price": 13.54,
-      "date": "2026-12-10"
+      "price": 12.64,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.9% below 7-day high of $14.70",
-      "bias": "bullish",
-      "ticker": "HBAN",
-      "price": 13.54,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $356.79",
+      "detail": "3.0% below 7-day high of $356.79",
       "bias": "bullish",
       "ticker": "HD",
-      "price": 345.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.7% below 7-day high of $136.62",
-      "bias": "bullish",
-      "ticker": "HIG",
-      "price": 130.17,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 71.0",
-      "bias": "bearish",
-      "ticker": "HII",
-      "price": 309.38,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $237.32",
-      "bias": "bullish",
-      "ticker": "HON",
-      "price": 227.16,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.7% below 7-day high of $31.46",
-      "bias": "bullish",
-      "ticker": "HPQ",
-      "price": 29.35,
-      "date": "2026-12-10"
+      "price": 346.02,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 21.2",
+      "detail": "RSI14 = 24.9",
+      "bias": "bullish",
+      "ticker": "HIG",
+      "price": 126.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.8% below 7-day high of $136.62",
+      "bias": "bullish",
+      "ticker": "HIG",
+      "price": 126.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 78.5",
+      "bias": "bearish",
+      "ticker": "HII",
+      "price": 308.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "HLT",
+      "price": 365.18,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "HON",
+      "price": 227.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $237.32",
+      "bias": "bullish",
+      "ticker": "HON",
+      "price": 227.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "HON",
+      "price": 227.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "HON",
+      "price": 227.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "HPE",
+      "price": 42.14,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "HPQ",
+      "price": 28.39,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 14.3",
       "bias": "bullish",
       "ticker": "HRL",
-      "price": 19.06,
-      "date": "2026-12-10"
+      "price": 18.62,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "HST",
-      "price": 25.28,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "HSY",
-      "price": 178.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 75.9",
-      "bias": "bearish",
-      "ticker": "HUM",
-      "price": 425.25,
-      "date": "2026-12-10"
+      "type": "MACD Bullish Crossover",
+      "detail": "MACD crossed above its signal line",
+      "bias": "bullish",
+      "ticker": "HSIC",
+      "price": 86.68,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.8% below 7-day high of $233.17",
+      "detail": "3.8% below 7-day high of $26.04",
+      "bias": "bullish",
+      "ticker": "HST",
+      "price": 25.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "HSY",
+      "price": 179.65,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "HUBB",
+      "price": 429.44,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.6% below 7-day high of $454.92",
+      "bias": "bullish",
+      "ticker": "HUBB",
+      "price": 429.44,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $432.21",
+      "bias": "bullish",
+      "ticker": "HUM",
+      "price": 414.77,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $233.17",
       "bias": "bullish",
       "ticker": "HWM",
-      "price": 222.01,
-      "date": "2026-12-10"
+      "price": 234.27,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.0% below 7-day high of $79.73",
+      "detail": "3.3% below 7-day high of $79.73",
       "bias": "bullish",
       "ticker": "IBKR",
-      "price": 77.33,
-      "date": "2026-12-10"
+      "price": 77.12,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 80.6",
+      "detail": "RSI14 = 77.8",
       "bias": "bearish",
       "ticker": "IBM",
-      "price": 278.38,
-      "date": "2026-12-10"
+      "price": 275.3,
+      "date": "2026-12-11"
     },
     {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.1",
+      "type": "Pullback",
+      "detail": "3.8% below 7-day high of $286.19",
+      "bias": "bullish",
+      "ticker": "IBM",
+      "price": 275.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
       "bias": "bearish",
       "ticker": "ICE",
-      "price": 181.1,
-      "date": "2026-12-10"
+      "price": 180.04,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
       "ticker": "IDXX",
-      "price": 707.59,
-      "date": "2026-12-10"
+      "price": 710.58,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.3% below 7-day high of $238.72",
+      "bias": "bullish",
+      "ticker": "IEX",
+      "price": 226.04,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "IEX",
-      "price": 223.53,
-      "date": "2026-12-10"
+      "ticker": "IFF",
+      "price": 81.7,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.5% below 7-day high of $239.19",
-      "bias": "bullish",
-      "ticker": "IEX",
-      "price": 223.53,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.4% below 7-day high of $85.72",
+      "detail": "4.7% below 7-day high of $85.72",
       "bias": "bullish",
       "ticker": "IFF",
-      "price": 81.13,
-      "date": "2026-12-10"
+      "price": 81.7,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "IFF",
+      "price": 81.7,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.4% below 7-day high of $217.69",
-      "bias": "bullish",
-      "ticker": "ILMN",
-      "price": 201.6,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $120.37",
+      "detail": "3.1% below 7-day high of $120.37",
       "bias": "bullish",
       "ticker": "INCY",
-      "price": 116.45,
-      "date": "2026-12-10"
+      "price": 116.58,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
-      "ticker": "INTU",
-      "price": 279.31,
-      "date": "2026-12-10"
+      "ticker": "INCY",
+      "price": 116.58,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
       "ticker": "INVH",
-      "price": 26.99,
-      "date": "2026-12-10"
+      "price": 27.24,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.5% below 7-day high of $27.96",
+      "detail": "7.4% below 7-day high of $32.73",
       "bias": "bullish",
-      "ticker": "INVH",
-      "price": 26.99,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $266.06",
-      "bias": "bullish",
-      "ticker": "IQV",
-      "price": 254.99,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "IR",
-      "price": 83.11,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $88.47",
-      "bias": "bullish",
-      "ticker": "IR",
-      "price": 83.11,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "IRM",
-      "price": 102.16,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.7% below 7-day high of $107.25",
-      "bias": "bullish",
-      "ticker": "IRM",
-      "price": 102.16,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.5% below 7-day high of $423.17",
-      "bias": "bullish",
-      "ticker": "ISRG",
-      "price": 395.64,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.0% below 7-day high of $191.17",
-      "bias": "bullish",
-      "ticker": "IT",
-      "price": 181.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $288.23",
-      "bias": "bullish",
-      "ticker": "ITW",
-      "price": 275.96,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "IVZ",
-      "price": 27.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.7% below 7-day high of $29.63",
-      "bias": "bullish",
-      "ticker": "IVZ",
-      "price": 27.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $155.44",
-      "bias": "bullish",
-      "ticker": "J",
-      "price": 149.14,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "JBHT",
-      "price": 223.45,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.9% below 7-day high of $239.96",
-      "bias": "bullish",
-      "ticker": "JBHT",
-      "price": 223.45,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "JCI",
-      "price": 133.64,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $268.29",
-      "bias": "bullish",
-      "ticker": "JNJ",
-      "price": 257.19,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.7% below 7-day high of $325.10",
-      "bias": "bullish",
-      "ticker": "JPM",
-      "price": 303.18,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.9% below 7-day high of $35.16",
-      "bias": "bullish",
-      "ticker": "KDP",
-      "price": 33.09,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.0% below 7-day high of $303.03",
-      "bias": "bullish",
-      "ticker": "KEYS",
-      "price": 287.78,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.5% below 7-day high of $109.77",
-      "bias": "bullish",
-      "ticker": "KMB",
-      "price": 103.77,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.4% below 7-day high of $33.50",
-      "bias": "bullish",
-      "ticker": "KMI",
-      "price": 32.03,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $70.32",
-      "bias": "bullish",
-      "ticker": "KR",
-      "price": 67.63,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 77.5",
-      "bias": "bearish",
-      "ticker": "LDOS",
-      "price": 143.3,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "LDOS",
-      "price": 143.3,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.5% below 7-day high of $80.26",
-      "bias": "bullish",
-      "ticker": "LEN",
-      "price": 75.84,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $369.34",
-      "bias": "bullish",
-      "ticker": "LII",
-      "price": 354.55,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $528.92",
-      "bias": "bullish",
-      "ticker": "LIN",
-      "price": 507.98,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $1428.54",
-      "bias": "bullish",
-      "ticker": "LLY",
-      "price": 1369.98,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 73.7",
-      "bias": "bearish",
-      "ticker": "LMT",
-      "price": 618.35,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.7% below 7-day high of $239.53",
-      "bias": "bullish",
-      "ticker": "LOW",
-      "price": 228.39,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "LVS",
-      "price": 36.91,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 25.1",
-      "bias": "bullish",
-      "ticker": "LYB",
-      "price": 50.4,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 74.1",
-      "bias": "bearish",
-      "ticker": "LYV",
-      "price": 193.38,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MA",
-      "price": 663.34,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.8",
-      "bias": "bearish",
-      "ticker": "MA",
-      "price": 663.34,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MAA",
-      "price": 115.04,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "MAA",
-      "price": 115.04,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "MAR",
-      "price": 421.29,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $87.93",
-      "bias": "bullish",
-      "ticker": "MAS",
-      "price": 82.6,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "MCD",
-      "price": 283.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "MCK",
-      "price": 1081.65,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MCO",
-      "price": 476.13,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.4% below 7-day high of $503.53",
-      "bias": "bullish",
-      "ticker": "MCO",
-      "price": 476.13,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 19.3",
-      "bias": "bullish",
-      "ticker": "MDT",
-      "price": 89.86,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.0% below 7-day high of $94.56",
-      "bias": "bullish",
-      "ticker": "MDT",
-      "price": 89.86,
-      "date": "2026-12-10"
+      "ticker": "IP",
+      "price": 30.31,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "META",
-      "price": 649.34,
-      "date": "2026-12-10"
+      "ticker": "IP",
+      "price": 30.31,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.0% below 7-day high of $34.34",
+      "detail": "3.9% below 7-day high of $266.06",
       "bias": "bullish",
-      "ticker": "MGM",
-      "price": 32.96,
-      "date": "2026-12-10"
+      "ticker": "IQV",
+      "price": 255.74,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
-      "ticker": "MGM",
-      "price": 32.96,
-      "date": "2026-12-10"
+      "ticker": "IQV",
+      "price": 255.74,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.9% below 7-day high of $88.47",
+      "bias": "bullish",
+      "ticker": "IR",
+      "price": 85.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.5% below 7-day high of $107.25",
+      "bias": "bullish",
+      "ticker": "IRM",
+      "price": 102.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.8% below 7-day high of $423.17",
+      "bias": "bullish",
+      "ticker": "ISRG",
+      "price": 402.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.4% below 7-day high of $191.17",
+      "bias": "bullish",
+      "ticker": "IT",
+      "price": 178.99,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.8% below 7-day high of $288.23",
+      "bias": "bullish",
+      "ticker": "ITW",
+      "price": 274.45,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ITW",
+      "price": 274.45,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.5% below 7-day high of $29.36",
+      "bias": "bullish",
+      "ticker": "IVZ",
+      "price": 27.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "IVZ",
+      "price": 27.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $155.44",
+      "bias": "bullish",
+      "ticker": "J",
+      "price": 149.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "J",
+      "price": 149.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.1% below 7-day high of $238.93",
+      "bias": "bullish",
+      "ticker": "JBHT",
+      "price": 221.88,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $268.29",
+      "bias": "bullish",
+      "ticker": "JNJ",
+      "price": 258.48,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "JNJ",
+      "price": 258.48,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $325.10",
+      "bias": "bullish",
+      "ticker": "JPM",
+      "price": 302.9,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "JPM",
+      "price": 302.9,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $35.16",
+      "bias": "bullish",
+      "ticker": "KDP",
+      "price": 32.94,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.3% below 7-day high of $25.68",
+      "bias": "bullish",
+      "ticker": "KHC",
+      "price": 24.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "KIM",
+      "price": 24.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.9% below 7-day high of $96.76",
+      "bias": "bullish",
+      "ticker": "KKR",
+      "price": 90.1,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.9% below 7-day high of $154.29",
+      "bias": "bullish",
+      "ticker": "KLAC",
+      "price": 142.1,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.7% below 7-day high of $109.77",
+      "bias": "bullish",
+      "ticker": "KMB",
+      "price": 104.65,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "KMB",
+      "price": 104.65,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "MKC",
-      "price": 48.12,
-      "date": "2026-12-10"
+      "ticker": "KMI",
+      "price": 31.03,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.2% below 7-day high of $49.73",
+      "detail": "7.4% below 7-day high of $33.50",
       "bias": "bullish",
+      "ticker": "KMI",
+      "price": 31.03,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.8% below 7-day high of $70.32",
+      "bias": "bullish",
+      "ticker": "KR",
+      "price": 66.92,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "KR",
+      "price": 66.92,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $109.30",
+      "bias": "bullish",
+      "ticker": "L",
+      "price": 105.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 79.5",
+      "bias": "bearish",
+      "ticker": "LDOS",
+      "price": 141.58,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.7% below 7-day high of $79.67",
+      "bias": "bullish",
+      "ticker": "LEN",
+      "price": 75.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "LEN",
+      "price": 75.91,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "LH",
+      "price": 377.94,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 73.6",
+      "bias": "bearish",
+      "ticker": "LHX",
+      "price": 265.89,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "LII",
+      "price": 358.58,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $528.92",
+      "bias": "bullish",
+      "ticker": "LIN",
+      "price": 504.56,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.2% below 7-day high of $612.64",
+      "bias": "bullish",
+      "ticker": "LITE",
+      "price": 574.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.8% below 7-day high of $1428.54",
+      "bias": "bullish",
+      "ticker": "LLY",
+      "price": 1374.86,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 72.5",
+      "bias": "bearish",
+      "ticker": "LMT",
+      "price": 610.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Golden Cross",
+      "detail": "SMA50 crossed above SMA200",
+      "bias": "bullish",
+      "ticker": "LNT",
+      "price": 69.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $73.86",
+      "bias": "bullish",
+      "ticker": "LNT",
+      "price": 69.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $239.53",
+      "bias": "bullish",
+      "ticker": "LOW",
+      "price": 228.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.9% below 7-day high of $103.91",
+      "bias": "bullish",
+      "ticker": "LULU",
+      "price": 95.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "LULU",
+      "price": 95.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.4% below 7-day high of $47.23",
+      "bias": "bullish",
+      "ticker": "LUV",
+      "price": 43.74,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 23.9",
+      "bias": "bullish",
+      "ticker": "LYB",
+      "price": 47.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 87.6",
+      "bias": "bearish",
+      "ticker": "LYV",
+      "price": 195.93,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $193.55",
+      "bias": "bullish",
+      "ticker": "LYV",
+      "price": 195.93,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MA",
+      "price": 661.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MAA",
+      "price": 115.14,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.3% below 7-day high of $432.09",
+      "bias": "bullish",
+      "ticker": "MAR",
+      "price": 417.82,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MAR",
+      "price": 417.82,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.5% below 7-day high of $87.93",
+      "bias": "bullish",
+      "ticker": "MAS",
+      "price": 83.09,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MAS",
+      "price": 83.09,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $503.53",
+      "bias": "bullish",
+      "ticker": "MCO",
+      "price": 474.99,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "MCO",
+      "price": 474.99,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $67.01",
+      "bias": "bullish",
+      "ticker": "MDLZ",
+      "price": 64.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 26.4",
+      "bias": "bullish",
+      "ticker": "MDT",
+      "price": 91.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.4% below 7-day high of $94.56",
+      "bias": "bullish",
+      "ticker": "MDT",
+      "price": 91.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 80.2",
+      "bias": "bearish",
+      "ticker": "META",
+      "price": 687.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $660.62",
+      "bias": "bullish",
+      "ticker": "META",
+      "price": 687.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
       "ticker": "MKC",
-      "price": 48.12,
-      "date": "2026-12-10"
+      "price": 48.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MKC",
+      "price": 48.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.4",
+      "bias": "bearish",
+      "ticker": "MLM",
+      "price": 561.0,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.2% below 7-day high of $192.73",
+      "bias": "bullish",
+      "ticker": "MMM",
+      "price": 186.55,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.4% below 7-day high of $45.19",
+      "bias": "bullish",
+      "ticker": "MNST",
+      "price": 42.74,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MNST",
+      "price": 42.74,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "MO",
+      "price": 75.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.9% below 7-day high of $79.28",
+      "bias": "bullish",
+      "ticker": "MO",
+      "price": 75.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $21.66",
+      "bias": "bullish",
+      "ticker": "MOS",
+      "price": 20.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "MOS",
+      "price": 20.67,
+      "date": "2026-12-11"
     },
     {
       "type": "Hammer",
       "detail": "Hammer candlestick on the latest bar",
       "bias": "bullish",
-      "ticker": "MKC",
-      "price": 48.12,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $561.14",
-      "bias": "bullish",
-      "ticker": "MLM",
-      "price": 542.9,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "MLM",
-      "price": 542.9,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MMM",
-      "price": 184.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $192.73",
-      "bias": "bullish",
-      "ticker": "MMM",
-      "price": 184.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.2% below 7-day high of $45.19",
-      "bias": "bullish",
-      "ticker": "MNST",
-      "price": 42.82,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MOS",
-      "price": 20.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.5% below 7-day high of $21.66",
-      "bias": "bullish",
-      "ticker": "MOS",
-      "price": 20.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.7% below 7-day high of $379.86",
-      "bias": "bullish",
       "ticker": "MPC",
-      "price": 358.23,
-      "date": "2026-12-10"
+      "price": 347.71,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
+      "type": "MACD Bullish Crossover",
+      "detail": "MACD crossed above its signal line",
+      "bias": "bullish",
       "ticker": "MPWR",
-      "price": 1289.46,
-      "date": "2026-12-10"
+      "price": 1361.21,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.5% below 7-day high of $144.56",
+      "detail": "6.6% below 7-day high of $1458.09",
+      "bias": "bullish",
+      "ticker": "MPWR",
+      "price": 1361.21,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $144.56",
       "bias": "bullish",
       "ticker": "MRK",
-      "price": 139.48,
-      "date": "2026-12-10"
+      "price": 139.17,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Death Cross",
+      "detail": "SMA50 crossed below SMA200",
+      "bias": "bearish",
+      "ticker": "MRVL",
+      "price": 148.86,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.6% below 7-day high of $258.39",
+      "detail": "7.8% below 7-day high of $161.45",
       "bias": "bullish",
-      "ticker": "MRNA",
-      "price": 238.7,
-      "date": "2026-12-10"
+      "ticker": "MRVL",
+      "price": 148.86,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.4% below 7-day high of $215.99",
-      "bias": "bullish",
-      "ticker": "MRSH",
-      "price": 208.75,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.1% below 7-day high of $174.82",
+      "detail": "7.2% below 7-day high of $174.79",
       "bias": "bullish",
       "ticker": "MS",
-      "price": 162.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "MSCI",
-      "price": 647.19,
-      "date": "2026-12-10"
+      "price": 162.16,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.1% below 7-day high of $667.90",
+      "detail": "4.1% below 7-day high of $667.90",
       "bias": "bullish",
       "ticker": "MSCI",
-      "price": 647.19,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 30.0",
-      "bias": "bullish",
-      "ticker": "MSFT",
-      "price": 441.6,
-      "date": "2026-12-10"
+      "price": 640.46,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.4% below 7-day high of $476.88",
+      "detail": "7.8% below 7-day high of $476.88",
       "bias": "bullish",
       "ticker": "MSFT",
-      "price": 441.6,
-      "date": "2026-12-10"
+      "price": 439.91,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.9% below 7-day high of $566.97",
+      "detail": "3.2% below 7-day high of $566.97",
       "bias": "bullish",
       "ticker": "MSI",
-      "price": 544.66,
-      "date": "2026-12-10"
+      "price": 549.02,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 29.9",
+      "detail": "RSI14 = 28.5",
       "bias": "bullish",
       "ticker": "MTB",
-      "price": 195.01,
-      "date": "2026-12-10"
+      "price": 190.81,
+      "date": "2026-12-11"
     },
     {
-      "type": "Pullback",
-      "detail": "7.9% below 7-day high of $211.74",
-      "bias": "bullish",
-      "ticker": "MTB",
-      "price": 195.01,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.1% below 7-day high of $1718.87",
-      "bias": "bullish",
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
       "ticker": "MTD",
-      "price": 1665.34,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.7% below 7-day high of $761.10",
-      "bias": "bullish",
-      "ticker": "MU",
-      "price": 709.77,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "MU",
-      "price": 709.77,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "NCLH",
-      "price": 18.74,
-      "date": "2026-12-10"
+      "price": 1669.49,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 70.4",
+      "detail": "RSI14 = 75.7",
+      "bias": "bearish",
+      "ticker": "NCLH",
+      "price": 19.09,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.0",
       "bias": "bearish",
       "ticker": "NDAQ",
-      "price": 112.17,
-      "date": "2026-12-10"
+      "price": 111.33,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.3% below 7-day high of $116.02",
+      "detail": "4.0% below 7-day high of $116.02",
       "bias": "bullish",
       "ticker": "NDAQ",
-      "price": 112.17,
-      "date": "2026-12-10"
+      "price": 111.33,
+      "date": "2026-12-11"
     },
     {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "NDSN",
-      "price": 317.29,
-      "date": "2026-12-10"
+      "ticker": "NDAQ",
+      "price": 111.33,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.3% below 7-day high of $338.59",
+      "detail": "3.7% below 7-day high of $338.59",
       "bias": "bullish",
       "ticker": "NDSN",
-      "price": 317.29,
-      "date": "2026-12-10"
+      "price": 325.99,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.8% below 7-day high of $87.47",
-      "bias": "bullish",
-      "ticker": "NEE",
-      "price": 82.43,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.2% below 7-day high of $114.58",
+      "detail": "5.6% below 7-day high of $114.58",
       "bias": "bullish",
       "ticker": "NEM",
-      "price": 107.53,
-      "date": "2026-12-10"
+      "price": 108.16,
+      "date": "2026-12-11"
     },
     {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 70.9",
       "bias": "bearish",
       "ticker": "NFLX",
-      "price": 59.99,
-      "date": "2026-12-10"
+      "price": 61.89,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 24.5",
+      "bias": "bullish",
+      "ticker": "NI",
+      "price": 42.02,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.5% below 7-day high of $36.07",
+      "detail": "6.8% below 7-day high of $45.08",
+      "bias": "bullish",
+      "ticker": "NI",
+      "price": 42.02,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.3% below 7-day high of $36.07",
       "bias": "bullish",
       "ticker": "NKE",
-      "price": 34.09,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Bullish Engulfing",
-      "detail": "Bullish Engulfing candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "NOC",
-      "price": 573.97,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.5% below 7-day high of $102.90",
-      "bias": "bullish",
-      "ticker": "NRG",
-      "price": 98.23,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "NSC",
-      "price": 321.31,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.2% below 7-day high of $338.91",
-      "bias": "bullish",
-      "ticker": "NSC",
-      "price": 321.31,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.5% below 7-day high of $180.82",
-      "bias": "bullish",
-      "ticker": "NTAP",
-      "price": 172.75,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.7% below 7-day high of $274.16",
-      "bias": "bullish",
-      "ticker": "NUE",
-      "price": 252.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.7% below 7-day high of $5740.34",
-      "bias": "bullish",
-      "ticker": "NVR",
-      "price": 5353.89,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "NXPI",
-      "price": 251.26,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "ODFL",
-      "price": 168.76,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $94.92",
-      "bias": "bullish",
-      "ticker": "OMC",
-      "price": 91.79,
-      "date": "2026-12-10"
+      "price": 34.16,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "ORCL",
-      "price": 96.76,
-      "date": "2026-12-10"
+      "ticker": "NKE",
+      "price": 34.16,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.5",
+      "bias": "bearish",
+      "ticker": "NOC",
+      "price": 568.49,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $586.80",
+      "bias": "bullish",
+      "ticker": "NOC",
+      "price": 568.49,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "NOC",
+      "price": 568.49,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 28.3",
+      "bias": "bullish",
+      "ticker": "NOW",
+      "price": 75.55,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.0% below 7-day high of $102.90",
+      "bias": "bullish",
+      "ticker": "NRG",
+      "price": 96.77,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.4% below 7-day high of $338.91",
+      "bias": "bullish",
+      "ticker": "NSC",
+      "price": 320.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "NSC",
+      "price": 320.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "NUE",
+      "price": 251.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.9% below 7-day high of $5714.29",
+      "bias": "bullish",
+      "ticker": "NVR",
+      "price": 5318.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $30.41",
+      "bias": "bullish",
+      "ticker": "NWS",
+      "price": 29.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "NWS",
+      "price": 29.32,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.5% below 7-day high of $27.06",
+      "bias": "bullish",
+      "ticker": "NWSA",
+      "price": 26.12,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "NXPI",
+      "price": 252.0,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $93.59",
+      "bias": "bullish",
+      "ticker": "OKE",
+      "price": 87.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "OKTA",
+      "price": 195.5,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "OMC",
+      "price": 89.95,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.2% below 7-day high of $94.92",
+      "bias": "bullish",
+      "ticker": "OMC",
+      "price": 89.95,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
       "ticker": "ORLY",
-      "price": 90.95,
-      "date": "2026-12-10"
+      "price": 90.59,
+      "date": "2026-12-11"
     },
     {
-      "type": "Pullback",
-      "detail": "5.8% below 7-day high of $55.79",
-      "bias": "bullish",
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "ORLY",
+      "price": 90.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
       "ticker": "OXY",
-      "price": 52.58,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.8% below 7-day high of $471.11",
-      "bias": "bullish",
-      "ticker": "PANW",
-      "price": 439.12,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.1% below 7-day high of $116.29",
-      "bias": "bullish",
-      "ticker": "PAYX",
-      "price": 112.68,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.1% below 7-day high of $113.69",
-      "bias": "bullish",
-      "ticker": "PCAR",
-      "price": 106.75,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "PCG",
-      "price": 14.0,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.4% below 7-day high of $14.64",
-      "bias": "bullish",
-      "ticker": "PCG",
-      "price": 14.0,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.2% below 7-day high of $76.12",
-      "bias": "bullish",
-      "ticker": "PEG",
-      "price": 73.7,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $139.87",
-      "bias": "bullish",
-      "ticker": "PEP",
-      "price": 134.17,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Hammer",
-      "detail": "Hammer candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "PEP",
-      "price": 134.17,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.0% below 7-day high of $28.92",
-      "bias": "bullish",
-      "ticker": "PFE",
-      "price": 28.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $965.90",
-      "bias": "bullish",
-      "ticker": "PH",
-      "price": 924.22,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.5% below 7-day high of $128.21",
-      "bias": "bullish",
-      "ticker": "PHM",
-      "price": 123.69,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.5% below 7-day high of $247.44",
-      "bias": "bullish",
-      "ticker": "PKG",
-      "price": 238.67,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $188.41",
-      "bias": "bullish",
-      "ticker": "PLTR",
-      "price": 180.87,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $190.62",
-      "bias": "bullish",
-      "ticker": "PM",
-      "price": 181.91,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 28.0",
-      "bias": "bullish",
-      "ticker": "PNC",
-      "price": 200.75,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $71.20",
-      "bias": "bullish",
-      "ticker": "PNR",
-      "price": 68.21,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.5% below 7-day high of $105.32",
-      "bias": "bullish",
-      "ticker": "PNW",
-      "price": 99.54,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.8% below 7-day high of $125.44",
-      "bias": "bullish",
-      "ticker": "PPG",
-      "price": 118.14,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $35.53",
-      "bias": "bullish",
-      "ticker": "PPL",
-      "price": 33.72,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 27.5",
-      "bias": "bullish",
-      "ticker": "PRU",
-      "price": 109.08,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Death Cross",
-      "detail": "SMA50 crossed below SMA200",
-      "bias": "bearish",
-      "ticker": "QCOM",
-      "price": 151.96,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "RCL",
-      "price": 326.47,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.3% below 7-day high of $98.80",
-      "bias": "bullish",
-      "ticker": "RDDT",
-      "price": 93.52,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "REG",
-      "price": 74.49,
-      "date": "2026-12-10"
+      "price": 50.11,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 75.5",
+      "detail": "RSI14 = 74.5",
       "bias": "bearish",
-      "ticker": "REGN",
-      "price": 1035.6,
-      "date": "2026-12-10"
+      "ticker": "PANW",
+      "price": 439.82,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.7% below 7-day high of $27.09",
+      "detail": "6.6% below 7-day high of $471.11",
       "bias": "bullish",
-      "ticker": "RF",
-      "price": 25.0,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.4% below 7-day high of $162.87",
-      "bias": "bullish",
-      "ticker": "RJF",
-      "price": 154.01,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "RKT",
-      "price": 14.87,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $15.58",
-      "bias": "bullish",
-      "ticker": "RKT",
-      "price": 14.87,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.6% below 7-day high of $408.98",
-      "bias": "bullish",
-      "ticker": "RL",
-      "price": 381.82,
-      "date": "2026-12-10"
+      "ticker": "PANW",
+      "price": 439.82,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
-      "ticker": "RL",
-      "price": 381.82,
-      "date": "2026-12-10"
+      "ticker": "PANW",
+      "price": 439.82,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.5% below 7-day high of $239.68",
+      "detail": "4.9% below 7-day high of $116.29",
       "bias": "bullish",
-      "ticker": "RMD",
-      "price": 231.33,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.7% below 7-day high of $407.74",
-      "bias": "bullish",
-      "ticker": "ROK",
-      "price": 384.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.9% below 7-day high of $37.95",
-      "bias": "bullish",
-      "ticker": "ROL",
-      "price": 36.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $492.57",
-      "bias": "bullish",
-      "ticker": "ROP",
-      "price": 472.56,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 24.3",
-      "bias": "bullish",
-      "ticker": "ROST",
-      "price": 189.96,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 73.9",
-      "bias": "bearish",
-      "ticker": "RTX",
-      "price": 204.72,
-      "date": "2026-12-10"
+      "ticker": "PAYX",
+      "price": 110.62,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "RVTY",
-      "price": 147.52,
-      "date": "2026-12-10"
+      "ticker": "PCAR",
+      "price": 107.06,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.4% below 7-day high of $157.53",
+      "detail": "5.8% below 7-day high of $113.69",
       "bias": "bullish",
-      "ticker": "RVTY",
-      "price": 147.52,
-      "date": "2026-12-10"
+      "ticker": "PCAR",
+      "price": 107.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "PCAR",
+      "price": 107.06,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.3% below 7-day high of $110.01",
+      "detail": "7.2% below 7-day high of $14.64",
       "bias": "bullish",
-      "ticker": "SBUX",
-      "price": 104.19,
-      "date": "2026-12-10"
+      "ticker": "PCG",
+      "price": 13.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.5% below 7-day high of $76.12",
+      "bias": "bullish",
+      "ticker": "PEG",
+      "price": 71.92,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.2% below 7-day high of $139.87",
+      "bias": "bullish",
+      "ticker": "PEP",
+      "price": 133.97,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "SCHW",
-      "price": 92.46,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.9% below 7-day high of $362.50",
-      "bias": "bullish",
-      "ticker": "SHW",
-      "price": 344.7,
-      "date": "2026-12-10"
+      "ticker": "PEP",
+      "price": 133.97,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "SJM",
-      "price": 132.15,
-      "date": "2026-12-10"
+      "ticker": "PFE",
+      "price": 27.82,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.8% below 7-day high of $28.92",
+      "bias": "bullish",
+      "ticker": "PFE",
+      "price": 27.82,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 26.8",
+      "bias": "bullish",
+      "ticker": "PFG",
+      "price": 89.64,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $231.57",
+      "bias": "bullish",
+      "ticker": "PGR",
+      "price": 223.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $965.90",
+      "bias": "bullish",
+      "ticker": "PH",
+      "price": 935.62,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Golden Cross",
+      "detail": "SMA50 crossed above SMA200",
+      "bias": "bullish",
+      "ticker": "PHM",
+      "price": 123.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.3% below 7-day high of $128.21",
+      "bias": "bullish",
+      "ticker": "PHM",
+      "price": 123.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PHM",
+      "price": 123.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PKG",
+      "price": 240.99,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "PLD",
+      "price": 125.28,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PLD",
+      "price": 125.28,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 74.7",
+      "bias": "bearish",
+      "ticker": "PLTR",
+      "price": 179.83,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $188.41",
+      "bias": "bullish",
+      "ticker": "PLTR",
+      "price": 179.83,
+      "date": "2026-12-11"
     },
     {
       "type": "Hammer",
       "detail": "Hammer candlestick on the latest bar",
       "bias": "bullish",
-      "ticker": "SJM",
-      "price": 132.15,
-      "date": "2026-12-10"
+      "ticker": "PLTR",
+      "price": 179.83,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "SLB",
-      "price": 46.58,
-      "date": "2026-12-10"
+      "ticker": "PM",
+      "price": 179.46,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.7% below 7-day high of $49.91",
+      "detail": "5.9% below 7-day high of $190.62",
       "bias": "bullish",
-      "ticker": "SLB",
-      "price": 46.58,
-      "date": "2026-12-10"
+      "ticker": "PM",
+      "price": 179.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 29.2",
+      "bias": "bullish",
+      "ticker": "PNC",
+      "price": 197.44,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.6% below 7-day high of $264.23",
+      "detail": "3.5% below 7-day high of $71.20",
       "bias": "bullish",
+      "ticker": "PNR",
+      "price": 68.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "PNR",
+      "price": 68.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PNR",
+      "price": 68.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.9% below 7-day high of $105.32",
+      "bias": "bullish",
+      "ticker": "PNW",
+      "price": 96.95,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PODD",
+      "price": 134.8,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.9% below 7-day high of $125.44",
+      "bias": "bullish",
+      "ticker": "PPG",
+      "price": 120.52,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PPG",
+      "price": 120.52,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.7% below 7-day high of $35.53",
+      "bias": "bullish",
+      "ticker": "PPL",
+      "price": 32.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 26.8",
+      "bias": "bullish",
+      "ticker": "PRU",
+      "price": 105.94,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "PSA",
+      "price": 330.56,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.5% below 7-day high of $252.79",
+      "bias": "bullish",
+      "ticker": "PSX",
+      "price": 236.42,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "PTC",
+      "price": 196.2,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "PWR",
+      "price": 596.07,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.7% below 7-day high of $58.85",
+      "bias": "bullish",
+      "ticker": "PYPL",
+      "price": 55.49,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.9% below 7-day high of $169.03",
+      "bias": "bullish",
+      "ticker": "QCOM",
+      "price": 155.65,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.5",
+      "bias": "bearish",
+      "ticker": "RCL",
+      "price": 330.94,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 72.4",
+      "bias": "bearish",
+      "ticker": "RDDT",
+      "price": 94.78,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 76.7",
+      "bias": "bearish",
+      "ticker": "REGN",
+      "price": 1041.1,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $162.10",
+      "bias": "bullish",
+      "ticker": "RJF",
+      "price": 151.92,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.5% below 7-day high of $408.98",
+      "bias": "bullish",
+      "ticker": "RL",
+      "price": 390.64,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $406.93",
+      "bias": "bullish",
+      "ticker": "ROK",
+      "price": 386.16,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.1% below 7-day high of $492.57",
+      "bias": "bullish",
+      "ticker": "ROP",
+      "price": 467.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 27.9",
+      "bias": "bullish",
+      "ticker": "ROST",
+      "price": 190.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ROST",
+      "price": 190.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "RSG",
+      "price": 245.81,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 83.2",
+      "bias": "bearish",
+      "ticker": "RTX",
+      "price": 206.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "RTX",
+      "price": 206.04,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $157.53",
+      "bias": "bullish",
+      "ticker": "RVTY",
+      "price": 147.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "RVTY",
+      "price": 147.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "SBAC",
+      "price": 180.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.6% below 7-day high of $110.01",
+      "bias": "bullish",
+      "ticker": "SBUX",
+      "price": 102.76,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "SCHW",
+      "price": 90.36,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $94.17",
+      "bias": "bullish",
+      "ticker": "SCHW",
+      "price": 90.36,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "SHW",
+      "price": 351.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.4% below 7-day high of $136.16",
+      "bias": "bullish",
+      "ticker": "SJM",
+      "price": 130.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "SJM",
+      "price": 130.23,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 77.9",
+      "bias": "bearish",
+      "ticker": "SKYD",
+      "price": 7.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
       "ticker": "SN",
-      "price": 246.83,
-      "date": "2026-12-10"
+      "price": 241.23,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
       "detail": "4.4% below 7-day high of $360.88",
       "bias": "bullish",
       "ticker": "SNA",
-      "price": 344.95,
-      "date": "2026-12-10"
+      "price": 345.05,
+      "date": "2026-12-11"
     },
     {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $457.33",
-      "bias": "bullish",
-      "ticker": "SNPS",
-      "price": 442.37,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "SOLV",
-      "price": 84.18,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $87.98",
-      "bias": "bullish",
-      "ticker": "SOLV",
-      "price": 84.18,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $478.61",
-      "bias": "bullish",
-      "ticker": "SPGI",
-      "price": 460.61,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.2% below 7-day high of $81.52",
-      "bias": "bullish",
-      "ticker": "SRE",
-      "price": 78.89,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.6% below 7-day high of $261.08",
-      "bias": "bullish",
-      "ticker": "STE",
-      "price": 249.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.5% below 7-day high of $166.40",
-      "bias": "bullish",
-      "ticker": "STT",
-      "price": 155.58,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Shooting Star",
-      "detail": "Shooting Star candlestick on the latest bar",
-      "bias": "bearish",
-      "ticker": "STT",
-      "price": 155.58,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.2% below 7-day high of $147.31",
-      "bias": "bullish",
-      "ticker": "STZ",
-      "price": 142.65,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "SW",
-      "price": 38.04,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 24.6",
-      "bias": "bullish",
-      "ticker": "SYF",
-      "price": 63.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.9% below 7-day high of $67.27",
-      "bias": "bullish",
-      "ticker": "SYF",
-      "price": 63.32,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.7% below 7-day high of $316.29",
-      "bias": "bullish",
-      "ticker": "SYK",
-      "price": 294.97,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "SYY",
-      "price": 79.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "5.1% below 7-day high of $83.38",
-      "bias": "bullish",
-      "ticker": "SYY",
-      "price": 79.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "T",
-      "price": 22.47,
-      "date": "2026-12-10"
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "SNA",
+      "price": 345.05,
+      "date": "2026-12-11"
     },
     {
       "type": "Hammer",
       "detail": "Hammer candlestick on the latest bar",
       "bias": "bullish",
-      "ticker": "T",
-      "price": 22.47,
-      "date": "2026-12-10"
+      "ticker": "SNDK",
+      "price": 85.59,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.9% below 7-day high of $457.33",
+      "bias": "bullish",
+      "ticker": "SNPS",
+      "price": 435.0,
+      "date": "2026-12-11"
     },
     {
       "type": "Golden Cross",
       "detail": "SMA50 crossed above SMA200",
       "bias": "bullish",
-      "ticker": "TDY",
-      "price": 645.98,
-      "date": "2026-12-10"
+      "ticker": "SO",
+      "price": 92.47,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.5% below 7-day high of $683.78",
+      "detail": "3.8% below 7-day high of $96.15",
       "bias": "bullish",
-      "ticker": "TDY",
-      "price": 645.98,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 29.9",
-      "bias": "bullish",
-      "ticker": "TFC",
-      "price": 42.93,
-      "date": "2026-12-10"
+      "ticker": "SO",
+      "price": 92.47,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.7% below 7-day high of $178.70",
+      "detail": "4.9% below 7-day high of $87.98",
       "bias": "bullish",
-      "ticker": "TGT",
-      "price": 164.99,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $138.83",
-      "bias": "bullish",
-      "ticker": "TJX",
-      "price": 133.01,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 80.8",
-      "bias": "bearish",
-      "ticker": "TKO",
-      "price": 208.36,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Hammer",
-      "detail": "Hammer candlestick on the latest bar",
-      "bias": "bullish",
-      "ticker": "TKO",
-      "price": 208.36,
-      "date": "2026-12-10"
+      "ticker": "SOLV",
+      "price": 83.65,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "TMO",
-      "price": 673.88,
-      "date": "2026-12-10"
+      "ticker": "SPGI",
+      "price": 459.89,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.6% below 7-day high of $714.15",
+      "detail": "3.9% below 7-day high of $478.61",
       "bias": "bullish",
-      "ticker": "TMO",
-      "price": 673.88,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.0% below 7-day high of $173.62",
-      "bias": "bullish",
-      "ticker": "TMUS",
-      "price": 161.43,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.3% below 7-day high of $279.70",
-      "bias": "bullish",
-      "ticker": "TPL",
-      "price": 267.78,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $55.53",
-      "bias": "bullish",
-      "ticker": "TRMB",
-      "price": 53.2,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.0% below 7-day high of $104.77",
-      "bias": "bullish",
-      "ticker": "TROW",
-      "price": 97.44,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "TRV",
-      "price": 390.8,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.1% below 7-day high of $407.47",
-      "bias": "bullish",
-      "ticker": "TRV",
-      "price": 390.8,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "TSLA",
-      "price": 347.87,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.2% below 7-day high of $240.78",
-      "bias": "bullish",
-      "ticker": "TTWO",
-      "price": 225.8,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $83.67",
-      "bias": "bullish",
-      "ticker": "TXT",
-      "price": 80.87,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "TYL",
-      "price": 418.65,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "6.2% below 7-day high of $108.95",
-      "bias": "bullish",
-      "ticker": "UAL",
-      "price": 102.15,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Oversold",
-      "detail": "RSI14 = 28.9",
-      "bias": "bullish",
-      "ticker": "UBER",
-      "price": 60.55,
-      "date": "2026-12-10"
+      "ticker": "SPGI",
+      "price": 459.89,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "UBER",
-      "price": 60.55,
-      "date": "2026-12-10"
+      "ticker": "SPGI",
+      "price": 459.89,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.0% below 7-day high of $81.52",
+      "bias": "bullish",
+      "ticker": "SRE",
+      "price": 76.66,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.7% below 7-day high of $261.08",
+      "bias": "bullish",
+      "ticker": "STE",
+      "price": 251.33,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "STE",
+      "price": 251.33,
+      "date": "2026-12-11"
     },
     {
       "type": "MACD Bearish Crossover",
       "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "ULTA",
-      "price": 636.55,
-      "date": "2026-12-10"
+      "ticker": "STLD",
+      "price": 208.88,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $166.40",
+      "bias": "bullish",
+      "ticker": "STT",
+      "price": 155.05,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "STT",
+      "price": 155.05,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Hammer",
+      "detail": "Hammer candlestick on the latest bar",
+      "bias": "bullish",
+      "ticker": "STX",
+      "price": 509.54,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "STZ",
+      "price": 143.57,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.2% below 7-day high of $42.15",
+      "bias": "bullish",
+      "ticker": "SW",
+      "price": 39.52,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "SWK",
+      "price": 101.71,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.6% below 7-day high of $81.94",
+      "bias": "bullish",
+      "ticker": "SWKS",
+      "price": 78.21,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 25.4",
+      "bias": "bullish",
+      "ticker": "SYF",
+      "price": 62.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.1% below 7-day high of $67.27",
+      "bias": "bullish",
+      "ticker": "SYF",
+      "price": 62.47,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.0% below 7-day high of $316.29",
+      "bias": "bullish",
+      "ticker": "SYK",
+      "price": 300.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.3% below 7-day high of $83.38",
+      "bias": "bullish",
+      "ticker": "SYY",
+      "price": 78.15,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 80.5",
+      "bias": "bearish",
+      "ticker": "TDG",
+      "price": 1285.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $1277.99",
+      "bias": "bullish",
+      "ticker": "TDG",
+      "price": 1285.67,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.0% below 7-day high of $683.78",
+      "bias": "bullish",
+      "ticker": "TDY",
+      "price": 656.27,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.8% below 7-day high of $216.61",
+      "bias": "bullish",
+      "ticker": "TEL",
+      "price": 206.2,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "TGT",
+      "price": 164.3,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "TJX",
+      "price": 135.14,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 89.4",
+      "bias": "bearish",
+      "ticker": "TKO",
+      "price": 214.55,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "30-Day High",
+      "detail": "Closed above 30-day high of $213.28",
+      "bias": "bullish",
+      "ticker": "TKO",
+      "price": 214.55,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.0% below 7-day high of $714.15",
+      "bias": "bullish",
+      "ticker": "TMO",
+      "price": 671.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "TMO",
+      "price": 671.34,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "TPR",
+      "price": 120.92,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.6% below 7-day high of $314.63",
+      "bias": "bullish",
+      "ticker": "TRGP",
+      "price": 290.82,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "4.4% below 7-day high of $55.31",
+      "bias": "bullish",
+      "ticker": "TRMB",
+      "price": 52.9,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "8.0% below 7-day high of $104.54",
+      "bias": "bullish",
+      "ticker": "TROW",
+      "price": 96.2,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "TROW",
+      "price": 96.2,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $407.47",
+      "bias": "bullish",
+      "ticker": "TRV",
+      "price": 379.68,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.2% below 7-day high of $37.75",
+      "bias": "bullish",
+      "ticker": "TSCO",
+      "price": 35.41,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.4% below 7-day high of $432.47",
+      "bias": "bullish",
+      "ticker": "TT",
+      "price": 400.31,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "TTWO",
+      "price": 231.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $240.51",
+      "bias": "bullish",
+      "ticker": "TTWO",
+      "price": 231.96,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.4% below 7-day high of $294.63",
+      "bias": "bullish",
+      "ticker": "TXN",
+      "price": 275.85,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $83.65",
+      "bias": "bullish",
+      "ticker": "TXT",
+      "price": 81.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "TXT",
+      "price": 81.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "TXT",
+      "price": 81.06,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bullish Crossover",
+      "detail": "MACD crossed above its signal line",
+      "bias": "bullish",
+      "ticker": "UAL",
+      "price": 113.19,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "UDR",
+      "price": 36.53,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
       "detail": "5.5% below 7-day high of $673.89",
       "bias": "bullish",
       "ticker": "ULTA",
-      "price": 636.55,
-      "date": "2026-12-10"
+      "price": 637.04,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.3% below 7-day high of $361.58",
+      "detail": "5.5% below 7-day high of $361.58",
       "bias": "bullish",
       "ticker": "UNH",
-      "price": 346.02,
-      "date": "2026-12-10"
+      "price": 341.69,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.8% below 7-day high of $302.24",
+      "detail": "5.2% below 7-day high of $302.24",
       "bias": "bullish",
       "ticker": "UNP",
-      "price": 284.58,
-      "date": "2026-12-10"
+      "price": 286.6,
+      "date": "2026-12-11"
     },
     {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 72.7",
+      "type": "Pullback",
+      "detail": "8.0% below 7-day high of $119.13",
+      "bias": "bullish",
+      "ticker": "UPS",
+      "price": 109.63,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
       "bias": "bearish",
-      "ticker": "V",
-      "price": 430.51,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.7% below 7-day high of $280.92",
-      "bias": "bullish",
-      "ticker": "VEEV",
-      "price": 270.39,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.2% below 7-day high of $24.68",
-      "bias": "bullish",
-      "ticker": "VICI",
-      "price": 23.88,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.3% below 7-day high of $356.86",
-      "bias": "bullish",
-      "ticker": "VLO",
-      "price": 345.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "VLO",
-      "price": 345.05,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $120.33",
-      "bias": "bullish",
-      "ticker": "VLTO",
-      "price": 115.52,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.8% below 7-day high of $292.15",
-      "bias": "bullish",
-      "ticker": "VMC",
-      "price": 281.02,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "RSI Overbought",
-      "detail": "RSI14 = 70.4",
-      "bias": "bearish",
-      "ticker": "VMRK",
-      "price": 65.76,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bullish Crossover",
-      "detail": "MACD crossed above its signal line",
-      "bias": "bullish",
-      "ticker": "VRSK",
-      "price": 211.29,
-      "date": "2026-12-10"
+      "ticker": "URI",
+      "price": 1056.86,
+      "date": "2026-12-11"
     },
     {
       "type": "Shooting Star",
       "detail": "Shooting Star candlestick on the latest bar",
       "bias": "bearish",
-      "ticker": "VRSK",
-      "price": 211.29,
-      "date": "2026-12-10"
+      "ticker": "URI",
+      "price": 1056.86,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "V",
+      "price": 429.4,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 71.9",
+      "bias": "bearish",
+      "ticker": "V",
+      "price": 429.4,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.6% below 7-day high of $337.42",
+      "detail": "5.8% below 7-day high of $280.92",
+      "bias": "bullish",
+      "ticker": "VEEV",
+      "price": 264.62,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.4% below 7-day high of $24.68",
+      "bias": "bullish",
+      "ticker": "VICI",
+      "price": 23.84,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "6.8% below 7-day high of $356.86",
+      "bias": "bullish",
+      "ticker": "VLO",
+      "price": 332.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Hammer",
+      "detail": "Hammer candlestick on the latest bar",
+      "bias": "bullish",
+      "ticker": "VLO",
+      "price": 332.46,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.9% below 7-day high of $120.33",
+      "bias": "bullish",
+      "ticker": "VLTO",
+      "price": 115.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "VLTO",
+      "price": 115.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Overbought",
+      "detail": "RSI14 = 70.6",
+      "bias": "bearish",
+      "ticker": "VMRK",
+      "price": 66.17,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bullish Engulfing",
+      "detail": "Bullish Engulfing candlestick on the latest bar",
+      "bias": "bullish",
+      "ticker": "VMRK",
+      "price": 66.17,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "VRSK",
+      "price": 211.05,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "VRSN",
+      "price": 324.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.8% below 7-day high of $337.42",
       "bias": "bullish",
       "ticker": "VRSN",
-      "price": 321.97,
-      "date": "2026-12-10"
+      "price": 324.75,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "VRT",
+      "price": 172.29,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "4.2% below 7-day high of $547.34",
+      "detail": "4.7% below 7-day high of $547.34",
       "bias": "bullish",
       "ticker": "VRTX",
-      "price": 524.58,
-      "date": "2026-12-10"
+      "price": 521.38,
+      "date": "2026-12-11"
     },
     {
-      "type": "Pullback",
-      "detail": "4.0% below 7-day high of $137.04",
+      "type": "Bullish Engulfing",
+      "detail": "Bullish Engulfing candlestick on the latest bar",
       "bias": "bullish",
-      "ticker": "VST",
-      "price": 131.62,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
       "ticker": "VTR",
-      "price": 88.15,
-      "date": "2026-12-10"
+      "price": 88.69,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.8% below 7-day high of $20.50",
+      "detail": "6.3% below 7-day high of $20.50",
       "bias": "bullish",
       "ticker": "VTRS",
-      "price": 19.31,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "WAB",
-      "price": 281.82,
-      "date": "2026-12-10"
+      "price": 19.2,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.7% below 7-day high of $301.96",
+      "detail": "5.3% below 7-day high of $301.96",
       "bias": "bullish",
       "ticker": "WAB",
-      "price": 281.82,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "WAT",
-      "price": 456.23,
-      "date": "2026-12-10"
+      "price": 285.99,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.2% below 7-day high of $486.44",
+      "detail": "5.3% below 7-day high of $486.44",
       "bias": "bullish",
       "ticker": "WAT",
-      "price": 456.23,
-      "date": "2026-12-10"
+      "price": 460.78,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.7% below 7-day high of $176.40",
+      "detail": "7.0% below 7-day high of $176.40",
       "bias": "bullish",
       "ticker": "WDAY",
-      "price": 166.35,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
-      "ticker": "WEC",
-      "price": 117.49,
-      "date": "2026-12-10"
+      "price": 163.99,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "6.2% below 7-day high of $81.86",
+      "detail": "7.8% below 7-day high of $329.61",
+      "bias": "bullish",
+      "ticker": "WDC",
+      "price": 303.89,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.6% below 7-day high of $119.33",
+      "bias": "bullish",
+      "ticker": "WEC",
+      "price": 115.05,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Bearish Engulfing",
+      "detail": "Bearish Engulfing candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "WEC",
+      "price": 115.05,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.6% below 7-day high of $81.86",
       "bias": "bullish",
       "ticker": "WFC",
-      "price": 76.81,
-      "date": "2026-12-10"
+      "price": 75.61,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "WFC",
+      "price": 75.61,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.6% below 7-day high of $73.83",
+      "detail": "6.3% below 7-day high of $73.29",
       "bias": "bullish",
       "ticker": "WMB",
-      "price": 71.18,
-      "date": "2026-12-10"
+      "price": 68.64,
+      "date": "2026-12-11"
     },
     {
-      "type": "Doji",
-      "detail": "Doji candlestick on the latest bar",
-      "bias": "neutral",
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
       "ticker": "WMT",
-      "price": 124.62,
-      "date": "2026-12-10"
+      "price": 124.17,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Oversold",
-      "detail": "RSI14 = 12.9",
+      "detail": "RSI14 = 24.7",
+      "bias": "bullish",
+      "ticker": "WRB",
+      "price": 73.28,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "5.2% below 7-day high of $77.34",
+      "bias": "bullish",
+      "ticker": "WRB",
+      "price": 73.28,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "RSI Oversold",
+      "detail": "RSI14 = 15.8",
       "bias": "bullish",
       "ticker": "WSM",
-      "price": 183.16,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "WTW",
-      "price": 346.54,
-      "date": "2026-12-10"
+      "price": 182.39,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "3.8% below 7-day high of $360.07",
+      "detail": "5.7% below 7-day high of $193.32",
       "bias": "bullish",
-      "ticker": "WTW",
-      "price": 346.54,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "WY",
-      "price": 19.93,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "3.4% below 7-day high of $20.64",
-      "bias": "bullish",
-      "ticker": "WY",
-      "price": 19.93,
-      "date": "2026-12-10"
+      "ticker": "WSM",
+      "price": 182.39,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
+      "ticker": "WY",
+      "price": 20.29,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
+      "ticker": "WY",
+      "price": 20.29,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Shooting Star",
+      "detail": "Shooting Star candlestick on the latest bar",
+      "bias": "bearish",
       "ticker": "WYNN",
-      "price": 83.46,
-      "date": "2026-12-10"
+      "price": 84.7,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
+      "ticker": "XOM",
+      "price": 152.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "5.5% below 7-day high of $82.41",
+      "detail": "6.6% below 7-day high of $163.31",
       "bias": "bullish",
-      "ticker": "XEL",
-      "price": 77.9,
-      "date": "2026-12-10"
+      "ticker": "XOM",
+      "price": 152.54,
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
@@ -3482,63 +4274,63 @@
       "bias": "bullish",
       "ticker": "XYL",
       "price": 96.09,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "XYZ",
-      "price": 73.7,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "type": "Pullback",
-      "detail": "7.7% below 7-day high of $79.81",
+      "detail": "6.5% below 7-day high of $79.81",
       "bias": "bullish",
       "ticker": "XYZ",
-      "price": 73.7,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "MACD Bearish Crossover",
-      "detail": "MACD crossed below its signal line",
-      "bias": "bearish",
-      "ticker": "YUM",
-      "price": 167.96,
-      "date": "2026-12-10"
+      "price": 74.63,
+      "date": "2026-12-11"
     },
     {
       "type": "RSI Overbought",
-      "detail": "RSI14 = 71.5",
+      "detail": "RSI14 = 71.2",
       "bias": "bearish",
       "ticker": "YUM",
-      "price": 167.96,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "4.2% below 7-day high of $109.18",
-      "bias": "bullish",
-      "ticker": "ZBH",
-      "price": 104.57,
-      "date": "2026-12-10"
-    },
-    {
-      "type": "Pullback",
-      "detail": "7.9% below 7-day high of $332.15",
-      "bias": "bullish",
-      "ticker": "ZBRA",
-      "price": 305.84,
-      "date": "2026-12-10"
+      "price": 169.13,
+      "date": "2026-12-11"
     },
     {
       "type": "Doji",
       "detail": "Doji candlestick on the latest bar",
       "bias": "neutral",
+      "ticker": "YUM",
+      "price": 169.13,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "7.4% below 7-day high of $332.15",
+      "bias": "bullish",
+      "ticker": "ZBRA",
+      "price": 307.62,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Doji",
+      "detail": "Doji candlestick on the latest bar",
+      "bias": "neutral",
+      "ticker": "ZBRA",
+      "price": 307.62,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "MACD Bearish Crossover",
+      "detail": "MACD crossed below its signal line",
+      "bias": "bearish",
       "ticker": "ZTS",
-      "price": 81.82,
-      "date": "2026-12-10"
+      "price": 81.4,
+      "date": "2026-12-11"
+    },
+    {
+      "type": "Pullback",
+      "detail": "3.1% below 7-day high of $83.98",
+      "bias": "bullish",
+      "ticker": "ZTS",
+      "price": 81.4,
+      "date": "2026-12-11"
     }
   ],
   "setups": [],
